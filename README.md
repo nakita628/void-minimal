@@ -11,8 +11,7 @@
 
 ```sh
 vp install
-vp dev            # http://localhost:5173
-vp run dev:host   # LAN / コンテナ外にも公開（--host）
+vp run dev    # http://localhost:5173（--host 付きで LAN / コンテナ外にも公開）
 ```
 
 | URL            | 内容                                                           |

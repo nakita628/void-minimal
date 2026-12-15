@@ -3,8 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vp dev",
-    "dev:host": "vp dev --host",
+    "dev": "vp dev --host",
     "build": "vp build",
     "deploy": "void deploy"
   },
