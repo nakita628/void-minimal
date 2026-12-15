@@ -1,9 +1,9 @@
 import type { Props } from "./[id].server";
 
-export default function UserPage({ user }: Props) {
+export default function UserPage({ id, name }: Props) {
   return (
     <h1>
-      User {user.id}: {user.name}
+      {id}: {name}
     </h1>
   );
 }

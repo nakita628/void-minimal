@@ -20,7 +20,7 @@ vp run dev    # http://localhost:5173（--host 付きで LAN / コンテナ外�
 | `/about`       | 静的ページ                                                     |
 | `/users/1`     | パスパラメータ付きページ。loader から `/api/users/[id]` を呼ぶ |
 | `/api/hello`   | `{"message":"Hello from Void"}`                                |
-| `/api/users/1` | `{"id":"1","name":"Ada"}`。存在しない id は 404                |
+| `/api/users/1` | `{"id":"1","name":"User 1"}`                                   |
 
 ## 構成
 
@@ -32,7 +32,6 @@ vp run dev    # http://localhost:5173（--host 付きで LAN / コンテナ外�
 | `pages/index.tsx` / `about.tsx` | `/` と `/about`                                                              |
 | `pages/users/[id].tsx`          | `/users/:id`                                                                 |
 | `pages/*.server.ts`             | 同名ページの loader。戻り値がページの props になる                           |
-| `pages/_not-found.tsx`          | 404 ページ                                                                   |
 | `vite.config.ts`                | `voidPlugin()` と `voidReact()`                                              |
 | `void.config.ts`                | `typedRoutes`（リンク先 URL の型チェック）と Workers の `compatibility_date` |
 | `tsconfig.json`                 | 自動生成される `.void/tsconfig.json` を継承                                  |

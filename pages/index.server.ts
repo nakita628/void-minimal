@@ -4,7 +4,4 @@ import { fetch } from "void/client";
 
 export type Props = InferProps<typeof loader>;
 
-export const loader = defineHandler(async () => {
-  const { message } = await fetch("/api/hello");
-  return { message };
-});
+export const loader = defineHandler(() => fetch("/api/hello"));
