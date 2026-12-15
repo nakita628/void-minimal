@@ -5,12 +5,14 @@
   "scripts": {
     "dev": "vp dev --host",
     "build": "vp build",
+    "check": "vp check",
     "deploy": "void deploy"
   },
   "dependencies": {
     "@void/react": "^1.15.0",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "valibot": "^1.6.0"
   },
   "devDependencies": {
     "@types/react": "^19.3.3",

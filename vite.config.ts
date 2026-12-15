@@ -4,4 +4,5 @@ import { voidPlugin } from "void";
 
 export default defineConfig({
   plugins: [voidPlugin(), voidReact()],
+  lint: { options: { typeAware: true, typeCheck: true } },
 });

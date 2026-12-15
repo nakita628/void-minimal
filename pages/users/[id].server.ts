@@ -1,9 +1,15 @@
-import { defineHandler } from "void";
+import { defineHandler, defineHead } from "void";
 import type { InferProps } from "void";
-import { fetch } from "void/client";
+import type { PageParams } from "void/routes";
+import { getUser } from "../../src/users";
 
 export type Props = InferProps<typeof loader>;
 
-export const loader = defineHandler((c) =>
-  fetch("/api/users/[id]", { params: { id: c.req.param("id") } }),
-);
+export const loader = defineHandler((c) => {
+  const { id } = c.req.param() as PageParams<"/users/[id]">;
+  const user = getUser(id);
+  if (!user) return c.notFound();
+  return { user };
+});
+
+export const head = defineHead<Props>((_c, { user }) => ({ title: user.name }));

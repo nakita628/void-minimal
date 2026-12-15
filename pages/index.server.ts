@@ -1,7 +1,7 @@
 import { defineHandler } from "void";
 import type { InferProps } from "void";
-import { fetch } from "void/client";
+import { getHello } from "../src/hello";
 
 export type Props = InferProps<typeof loader>;
 
-export const loader = defineHandler(() => fetch("/api/hello"));
+export const loader = defineHandler(() => getHello());

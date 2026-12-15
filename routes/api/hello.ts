@@ -1,5 +1,4 @@
 import { defineHandler } from "void";
+import { getHello } from "../../src/hello";
 
-export const GET = defineHandler(() => {
-  return { message: "Hello from Void" };
-});
+export const GET = defineHandler(() => getHello());
