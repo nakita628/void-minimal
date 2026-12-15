@@ -1,0 +1,29 @@
+{
+  "name": "void-minimal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vp dev",
+    "dev:host": "vp dev --host",
+    "build": "vp build",
+    "deploy": "void deploy"
+  },
+  "dependencies": {
+    "@void/react": "^1.15.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "vite-plus": "^1.10.0",
+    "void": "^1.15.0"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "24.22.3",
+      "onFail": "download"
+    }
+  }
+}
